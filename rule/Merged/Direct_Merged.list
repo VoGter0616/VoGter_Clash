@@ -1,13 +1,13 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-27 15:19:15 (UTC+8)
+# UPDATED: 2026-12-27 19:02:11 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 1588
+# DOMAIN-SUFFIX: 1589
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
-# NEWLY ADDED: 806
-# TOTAL: 1897
+# NEWLY ADDED: 1
+# TOTAL: 1898
 
 DOMAIN,controlplane.tailscale.com
 DOMAIN,derp10b.tailscale.com
@@ -931,6 +931,7 @@ DOMAIN-SUFFIX,lanyun.net
 DOMAIN-SUFFIX,laogongju.com
 DOMAIN-SUFFIX,latexlive.com
 DOMAIN-SUFFIX,laupqc.com
+DOMAIN-SUFFIX,lckmzx.com
 DOMAIN-SUFFIX,ldboost.com
 DOMAIN-SUFFIX,ldd678.com
 DOMAIN-SUFFIX,leadweigh.com
