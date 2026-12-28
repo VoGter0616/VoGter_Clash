@@ -1,12 +1,14 @@
 # CDN_Merged
-# UPDATED: 2026-12-27 18:58:26 (UTC+8)
+# UPDATED: 2026-12-28 13:57:54 (UTC+8)
 # DOMAIN: 7
 # DOMAIN-KEYWORD: 12
-# DOMAIN-SUFFIX: 157
-# IP-CIDR: 32
+# DOMAIN-SUFFIX: 139
+# IP-CIDR: 27
 # IP-CIDR6: 0
+# REMOVED BLACKLIST: 0
+# DEDUPED/CONFLICTS: 49
 # NEWLY ADDED: 0
-# TOTAL: 208
+# TOTAL: 185
 
 DOMAIN,crl.apple.com
 DOMAIN,ns1.pubdns.co
@@ -48,12 +50,6 @@ DOMAIN-SUFFIX,cs.steampowered.com
 DOMAIN-SUFFIX,ctobsnssdk.com
 DOMAIN-SUFFIX,datatft.com
 DOMAIN-SUFFIX,digicert.com
-DOMAIN-SUFFIX,docker.1panel.live
-DOMAIN-SUFFIX,docker.kejilion.pro
-DOMAIN-SUFFIX,docker.unsee.tech
-DOMAIN-SUFFIX,dockerpull.org
-DOMAIN-SUFFIX,dockerpull.pw
-DOMAIN-SUFFIX,emby.yun
 DOMAIN-SUFFIX,entrust.com
 DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,fancydsp.com
@@ -79,17 +75,12 @@ DOMAIN-SUFFIX,gputechconf.jp
 DOMAIN-SUFFIX,growingio.com
 DOMAIN-SUFFIX,hdchina.org
 DOMAIN-SUFFIX,hdsky.me
-DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,identitytrust.de
 DOMAIN-SUFFIX,igexin.com
 DOMAIN-SUFFIX,jiguang.cn
 DOMAIN-SUFFIX,jpush.io
 DOMAIN-SUFFIX,lamgo.io
-DOMAIN-SUFFIX,m-team.cc
-DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,miaozhen.com
-DOMAIN-SUFFIX,mipush.com
-DOMAIN-SUFFIX,miraiemby.com
 DOMAIN-SUFFIX,mysub.cc
 DOMAIN-SUFFIX,netease.im
 DOMAIN-SUFFIX,nexusphp.org
@@ -141,13 +132,10 @@ DOMAIN-SUFFIX,opentracker.i2p.rocks
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,pangle.io
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
-DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,pthome.net
 DOMAIN-SUFFIX,publicbt.com
 DOMAIN-SUFFIX,qbittorrent.org
-DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,registry.dockermirror.com
 DOMAIN-SUFFIX,reyun.com
 DOMAIN-SUFFIX,rongcloud.cn
 DOMAIN-SUFFIX,sectigo.com
@@ -169,13 +157,9 @@ DOMAIN-SUFFIX,tegrazone.co.kr
 DOMAIN-SUFFIX,tegrazone.com
 DOMAIN-SUFFIX,tegrazone.jp
 DOMAIN-SUFFIX,tegrazone.kr
-DOMAIN-SUFFIX,terra-master.com
 DOMAIN-SUFFIX,thawte.com
-DOMAIN-SUFFIX,tnas.link
-DOMAIN-SUFFIX,tnas.online
 DOMAIN-SUFFIX,transmissionbt.com
 DOMAIN-SUFFIX,ubixioe.com
-DOMAIN-SUFFIX,ugdocker.link
 DOMAIN-SUFFIX,ugdtimg.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
@@ -208,11 +192,6 @@ IP-CIDR,205.185.194.0/24,no-resolve
 IP-CIDR,205.196.6.0/24,no-resolve
 IP-CIDR,208.64.200.0/22,no-resolve
 IP-CIDR,208.78.164.0/22,no-resolve
-IP-CIDR,218.78.7.16/32,no-resolve
 IP-CIDR,45.121.184.0/24,no-resolve
-IP-CIDR,47.246.103.0/24,no-resolve
-IP-CIDR,47.246.177.0/24,no-resolve
-IP-CIDR,47.246.180.0/24,no-resolve
-IP-CIDR,47.246.99.0/24,no-resolve
 IP-CIDR,62.210.122.0/24,no-resolve
 IP-CIDR,91.121.144.0/24,no-resolve
