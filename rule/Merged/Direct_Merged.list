@@ -1,12 +1,14 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-27 19:02:11 (UTC+8)
+# UPDATED: 2026-12-28 13:58:39 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
 # DOMAIN-SUFFIX: 1589
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
-# NEWLY ADDED: 1
+# REMOVED BLACKLIST: 2
+# DEDUPED/CONFLICTS: 0
+# NEWLY ADDED: 2
 # TOTAL: 1898
 
 DOMAIN,controlplane.tailscale.com
@@ -273,8 +275,6 @@ DOMAIN-SUFFIX,aitongqian.com
 DOMAIN-SUFFIX,aixiashu.la
 DOMAIN-SUFFIX,aiyohoo.com
 DOMAIN-SUFFIX,aizuoye100.com
-DOMAIN-SUFFIX,akamaihd.net
-DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,aliziku.com
 DOMAIN-SUFFIX,allptt.com
 DOMAIN-SUFFIX,allsaints.top
@@ -1311,6 +1311,7 @@ DOMAIN-SUFFIX,spdb.com.cn
 DOMAIN-SUFFIX,spisec.com
 DOMAIN-SUFFIX,spst1.com
 DOMAIN-SUFFIX,sptv.ii00.cc
+DOMAIN-SUFFIX,sqwannet.com
 DOMAIN-SUFFIX,srcb.com
 DOMAIN-SUFFIX,ssjj2.com
 DOMAIN-SUFFIX,stargame.group
@@ -1382,6 +1383,7 @@ DOMAIN-SUFFIX,tianlala.com
 DOMAIN-SUFFIX,tianruo.xyz
 DOMAIN-SUFFIX,tigerbrokers.com
 DOMAIN-SUFFIX,timbrd.com
+DOMAIN-SUFFIX,timebook.cc
 DOMAIN-SUFFIX,tixue.net
 DOMAIN-SUFFIX,tjfuxinjia.com
 DOMAIN-SUFFIX,tjnhscgs.com
