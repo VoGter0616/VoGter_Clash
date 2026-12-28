@@ -1,12 +1,14 @@
 # AI_Merged
-# UPDATED: 2026-12-27 18:55:11 (UTC+8)
-# DOMAIN: 14
+# UPDATED: 2026-12-28 13:57:09 (UTC+8)
+# DOMAIN: 11
 # DOMAIN-KEYWORD: 0
 # DOMAIN-SUFFIX: 11
 # IP-CIDR: 0
 # IP-CIDR6: 0
+# REMOVED BLACKLIST: 3
+# DEDUPED/CONFLICTS: 2
 # NEWLY ADDED: 0
-# TOTAL: 25
+# TOTAL: 22
 
 DOMAIN,api.msn.com
 DOMAIN,assets.msn.com
@@ -14,10 +16,7 @@ DOMAIN,copilot.microsoft.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,in.appcenter.ms
-DOMAIN,location.microsoft.com
-DOMAIN,odc.officeapps.live.com
 DOMAIN,r.bing.com
-DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
 DOMAIN,sydney.bing.com
