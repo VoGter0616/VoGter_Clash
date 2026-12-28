@@ -1,13 +1,14 @@
 # Custom_Proxy_List
-# UPDATED: 2026-12-28 14:00:29 (UTC+8)
-# DOMAIN: 13
+# UPDATED: 2026-12-28 14:13:15 (UTC+8)
+# DOMAIN: 12
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 6767
+# DOMAIN-SUFFIX: 6765
 # IP-CIDR: 78
 # IP-CIDR6: 2
 # DEDUPED/CONFLICTS: 144
-# NEWLY ADDED: 0
-# TOTAL: 6880
+# BLACKLISTED: 3
+# NEWLY ADDED: 1
+# TOTAL: 6877
 
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
@@ -19,7 +20,6 @@ DOMAIN,link-47nbcuc7.gaapqcloud.com.cn
 DOMAIN,login.microsoftonline.com
 DOMAIN,tailscale.com
 DOMAIN,testflight.apple.com
-DOMAIN,ts.net
 DOMAIN,voice.telephony.goog
 DOMAIN,www.tailscale.com
 DOMAIN-KEYWORD,1drv
@@ -2317,8 +2317,6 @@ DOMAIN-SUFFIX,gfw.press
 DOMAIN-SUFFIX,gfw.report
 DOMAIN-SUFFIX,gfwatch.org
 DOMAIN-SUFFIX,gfwbao.com
-DOMAIN-SUFFIX,gfwlist.end
-DOMAIN-SUFFIX,gfwlist.start
 DOMAIN-SUFFIX,gfx.ms
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,ggssl.com
@@ -5777,6 +5775,7 @@ DOMAIN-SUFFIX,truthsocial.com
 DOMAIN-SUFFIX,truveo.com
 DOMAIN-SUFFIX,tryai.dev
 DOMAIN-SUFFIX,tryheart.jp
+DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,tsctv.net
 DOMAIN-SUFFIX,tsemtulku.com
 DOMAIN-SUFFIX,tsquare.tv
@@ -6079,7 +6078,6 @@ DOMAIN-SUFFIX,uygur.org
 DOMAIN-SUFFIX,uymaarip.com
 DOMAIN-SUFFIX,v.gd
 DOMAIN-SUFFIX,v.recipes
-DOMAIN-SUFFIX,v.roucdn
 DOMAIN-SUFFIX,v2.help
 DOMAIN-SUFFIX,v2.hysteria.network
 DOMAIN-SUFFIX,v2ex.co
