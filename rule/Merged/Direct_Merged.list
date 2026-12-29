@@ -1,15 +1,15 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-28 13:58:39 (UTC+8)
+# UPDATED: 2026-12-29 20:14:31 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 1589
+# DOMAIN-SUFFIX: 1597
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
 # REMOVED BLACKLIST: 2
 # DEDUPED/CONFLICTS: 0
-# NEWLY ADDED: 2
-# TOTAL: 1898
+# NEWLY ADDED: 8
+# TOTAL: 1906
 
 DOMAIN,controlplane.tailscale.com
 DOMAIN,derp10b.tailscale.com
@@ -124,6 +124,7 @@ DOMAIN-SUFFIX,112114.xyz
 DOMAIN-SUFFIX,115cdn.de
 DOMAIN-SUFFIX,123795.com
 DOMAIN-SUFFIX,123clouddisk.com
+DOMAIN-SUFFIX,123jx.vip
 DOMAIN-SUFFIX,1254225.com
 DOMAIN-SUFFIX,12zayb.com
 DOMAIN-SUFFIX,1335273.com
@@ -741,6 +742,7 @@ DOMAIN-SUFFIX,hjgdrop.cc
 DOMAIN-SUFFIX,hkchat.app
 DOMAIN-SUFFIX,hnchasing.com
 DOMAIN-SUFFIX,hndk1.com
+DOMAIN-SUFFIX,hnxsl.top
 DOMAIN-SUFFIX,hnxzctec.com
 DOMAIN-SUFFIX,hnzjyw.com
 DOMAIN-SUFFIX,ho9.cc
@@ -979,6 +981,7 @@ DOMAIN-SUFFIX,lx51ib3szv.cc
 DOMAIN-SUFFIX,lybua.top
 DOMAIN-SUFFIX,lyihub.com
 DOMAIN-SUFFIX,lyilife.com
+DOMAIN-SUFFIX,lynywlkj.com
 DOMAIN-SUFFIX,lyxx.store
 DOMAIN-SUFFIX,lzgame.top
 DOMAIN-SUFFIX,m-team.cc
@@ -1197,6 +1200,7 @@ DOMAIN-SUFFIX,qianxueyunke.com
 DOMAIN-SUFFIX,qianyuanshutou.com
 DOMAIN-SUFFIX,qiaoqiaoyun.com
 DOMAIN-SUFFIX,qiaoxuesi.com
+DOMAIN-SUFFIX,qibook.com
 DOMAIN-SUFFIX,qingjiansoft.com
 DOMAIN-SUFFIX,qinglue.com
 DOMAIN-SUFFIX,qiongshu.net
@@ -1208,6 +1212,7 @@ DOMAIN-SUFFIX,qmpx.net
 DOMAIN-SUFFIX,qpe27.top
 DOMAIN-SUFFIX,qqzeng.com
 DOMAIN-SUFFIX,qswpt.com
+DOMAIN-SUFFIX,quanpt.com
 DOMAIN-SUFFIX,quanxinfu.com
 DOMAIN-SUFFIX,quanzhua.com
 DOMAIN-SUFFIX,qushuiyin.ink
@@ -1229,6 +1234,7 @@ DOMAIN-SUFFIX,rkgamingstore.com
 DOMAIN-SUFFIX,ro1029mango.com
 DOMAIN-SUFFIX,rockchips.net
 DOMAIN-SUFFIX,rocrp.net
+DOMAIN-SUFFIX,rongtai8.com
 DOMAIN-SUFFIX,royqh.net
 DOMAIN-SUFFIX,rsfcxq.com
 DOMAIN-SUFFIX,rsmods.cc
@@ -1285,6 +1291,7 @@ DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,shuqiandiqiu.com
 DOMAIN-SUFFIX,shytkjgs.com
 DOMAIN-SUFFIX,shyxhy.com
+DOMAIN-SUFFIX,sinocld.com
 DOMAIN-SUFFIX,sisiim.com
 DOMAIN-SUFFIX,sixloy428.top
 DOMAIN-SUFFIX,sjchess.com
@@ -1497,6 +1504,7 @@ DOMAIN-SUFFIX,wty-yy.top
 DOMAIN-SUFFIX,wuhanjijin.com
 DOMAIN-SUFFIX,wwwh.eu.org
 DOMAIN-SUFFIX,wwwwqq.com
+DOMAIN-SUFFIX,wx-gascloud.com
 DOMAIN-SUFFIX,wxdw.top
 DOMAIN-SUFFIX,wyswgb.com
 DOMAIN-SUFFIX,x-gpu.com
