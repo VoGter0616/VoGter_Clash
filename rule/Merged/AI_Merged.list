@@ -1,21 +1,18 @@
 # AI_Merged
-# UPDATED: 2026-12-28 20:45:32 (UTC+8)
-# DOMAIN: 11
+# UPDATED: 2026-12-29 19:57:01 (UTC+8)
+# DOMAIN: 8
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 13
 # IP-CIDR: 0
 # IP-CIDR6: 0
-# REMOVED BLACKLIST: 3
+# REMOVED BLACKLIST: 0
 # DEDUPED/CONFLICTS: 2
-# NEWLY ADDED: 0
-# TOTAL: 22
+# NEWLY ADDED: 3
+# TOTAL: 21
 
-DOMAIN,api.msn.com
-DOMAIN,assets.msn.com
-DOMAIN,copilot.microsoft.com
+DOMAIN,designer.microsoft.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,in.appcenter.ms
 DOMAIN,r.bing.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
@@ -26,6 +23,8 @@ DOMAIN-SUFFIX,api.microsoftapp.net
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,computer.perplexity.ai
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,edgeservices.bing.com
 DOMAIN-SUFFIX,labs.perplexity.ai
 DOMAIN-SUFFIX,openrouter.ai
