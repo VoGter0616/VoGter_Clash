@@ -1,5 +1,7 @@
-# NAME: Bahamut (Refined)
+# NAME: Bahamut
+# DESCRIPTION: Bahamut / Gamer core domains
+# UPDATED: 2026-12-29
+
 DOMAIN,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,gamer.com.tw
-DOMAIN-SUFFIX,viblast.com
