@@ -1,22 +1,18 @@
 # NAME: Copilot
-# DESCRIPTION: Microsoft Copilot / Bing related domains
-# UPDATED: 2026-09-02
-# NOTE: OpenAI domains and generic third-party dependencies are intentionally excluded.
+# DESCRIPTION: Microsoft Copilot / Bing AI core domains
+# UPDATED: 2026-12-29
+# NOTE: OpenAI domains and generic Microsoft/MSN telemetry/Office domains are excluded.
 #       Keep OpenAI/ChatGPT in a separate OpenAI rule set.
 
-DOMAIN,copilot.microsoft.com
-DOMAIN,api.msn.com
-DOMAIN,assets.msn.com
+DOMAIN,designer.microsoft.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,in.appcenter.ms
-DOMAIN,location.microsoft.com
-DOMAIN,odc.officeapps.live.com
 DOMAIN,r.bing.com
-DOMAIN,self.events.data.microsoft.com
 DOMAIN,services.bingapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,www.bing.com
 DOMAIN-SUFFIX,api.microsoftapp.net
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,edgeservices.bing.com
