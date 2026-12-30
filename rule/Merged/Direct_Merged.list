@@ -1,15 +1,15 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-29 20:14:31 (UTC+8)
+# UPDATED: 2026-12-30 19:42:45 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 1597
+# DOMAIN-SUFFIX: 1604
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
 # REMOVED BLACKLIST: 2
 # DEDUPED/CONFLICTS: 0
-# NEWLY ADDED: 8
-# TOTAL: 1906
+# NEWLY ADDED: 7
+# TOTAL: 1913
 
 DOMAIN,controlplane.tailscale.com
 DOMAIN,derp10b.tailscale.com
@@ -135,6 +135,7 @@ DOMAIN-SUFFIX,17227877.com
 DOMAIN-SUFFIX,17van.com
 DOMAIN-SUFFIX,18927710.com
 DOMAIN-SUFFIX,1996999.xyz
+DOMAIN-SUFFIX,1lg35zb.cc
 DOMAIN-SUFFIX,1o057bolbb.com
 DOMAIN-SUFFIX,1panel.dev
 DOMAIN-SUFFIX,204cloud.com
@@ -270,6 +271,7 @@ DOMAIN-SUFFIX,aidream.website
 DOMAIN-SUFFIX,aigodlike.com
 DOMAIN-SUFFIX,aimes-soft.com
 DOMAIN-SUFFIX,ainfinit.com
+DOMAIN-SUFFIX,ainomam.com
 DOMAIN-SUFFIX,aisnogames.com
 DOMAIN-SUFFIX,aistudio-app.com
 DOMAIN-SUFFIX,aitongqian.com
@@ -445,6 +447,7 @@ DOMAIN-SUFFIX,cmbchina.com
 DOMAIN-SUFFIX,cmbimg.com
 DOMAIN-SUFFIX,cmhk.com
 DOMAIN-SUFFIX,cmrh.com
+DOMAIN-SUFFIX,cmsrict.com
 DOMAIN-SUFFIX,cn-music.mefun.vip
 DOMAIN-SUFFIX,cnb.space
 DOMAIN-SUFFIX,cocav.com
@@ -494,6 +497,7 @@ DOMAIN-SUFFIX,dfcfw.com
 DOMAIN-SUFFIX,dfhog.com
 DOMAIN-SUFFIX,dg3yy.com
 DOMAIN-SUFFIX,dggdjt.com
+DOMAIN-SUFFIX,dgkux3v.cc
 DOMAIN-SUFFIX,dhjsnx.com
 DOMAIN-SUFFIX,dhub.kubesre.xyz
 DOMAIN-SUFFIX,diandaojia.net
@@ -556,6 +560,7 @@ DOMAIN-SUFFIX,eye4cloud.com
 DOMAIN-SUFFIX,eyosc.com
 DOMAIN-SUFFIX,f691ax6.cc
 DOMAIN-SUFFIX,faka163.com
+DOMAIN-SUFFIX,fanconn.com
 DOMAIN-SUFFIX,faramita.cloud
 DOMAIN-SUFFIX,fastify.cc
 DOMAIN-SUFFIX,fb71ef91e1014.beer
@@ -789,6 +794,7 @@ DOMAIN-SUFFIX,hx0.store
 DOMAIN-SUFFIX,hxb.com.cn
 DOMAIN-SUFFIX,hxzhyl.com
 DOMAIN-SUFFIX,hybiome.com
+DOMAIN-SUFFIX,hz-lawyer.com
 DOMAIN-SUFFIX,hzhuanen.top
 DOMAIN-SUFFIX,hzlawyer.net
 DOMAIN-SUFFIX,hzqsn.com
@@ -1215,6 +1221,7 @@ DOMAIN-SUFFIX,qswpt.com
 DOMAIN-SUFFIX,quanpt.com
 DOMAIN-SUFFIX,quanxinfu.com
 DOMAIN-SUFFIX,quanzhua.com
+DOMAIN-SUFFIX,quarkpicture.com
 DOMAIN-SUFFIX,qushuiyin.ink
 DOMAIN-SUFFIX,quwan.co
 DOMAIN-SUFFIX,quxuanshu.com
