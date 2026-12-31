@@ -1,15 +1,15 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-30 19:42:45 (UTC+8)
+# UPDATED: 2026-12-31 20:04:48 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 1604
+# DOMAIN-SUFFIX: 1613
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
 # REMOVED BLACKLIST: 2
 # DEDUPED/CONFLICTS: 0
-# NEWLY ADDED: 7
-# TOTAL: 1913
+# NEWLY ADDED: 9
+# TOTAL: 1922
 
 DOMAIN,controlplane.tailscale.com
 DOMAIN,derp10b.tailscale.com
@@ -131,6 +131,7 @@ DOMAIN-SUFFIX,1335273.com
 DOMAIN-SUFFIX,14590562.com
 DOMAIN-SUFFIX,153532.com
 DOMAIN-SUFFIX,16688.store
+DOMAIN-SUFFIX,16pa.top
 DOMAIN-SUFFIX,17227877.com
 DOMAIN-SUFFIX,17van.com
 DOMAIN-SUFFIX,18927710.com
@@ -187,6 +188,7 @@ DOMAIN-SUFFIX,54684661.com
 DOMAIN-SUFFIX,55555.ink
 DOMAIN-SUFFIX,56tvc.com
 DOMAIN-SUFFIX,580ai.net
+DOMAIN-SUFFIX,5laoban.com
 DOMAIN-SUFFIX,60601826.com
 DOMAIN-SUFFIX,618208.xyz
 DOMAIN-SUFFIX,657192.com
@@ -374,6 +376,7 @@ DOMAIN-SUFFIX,bxjddjt.com
 DOMAIN-SUFFIX,bxlsj.com
 DOMAIN-SUFFIX,byyang.top
 DOMAIN-SUFFIX,byyoung.top
+DOMAIN-SUFFIX,c2r.top
 DOMAIN-SUFFIX,c31lyi3.cc
 DOMAIN-SUFFIX,ca-sinfusi.com
 DOMAIN-SUFFIX,caetar.com
@@ -898,6 +901,7 @@ DOMAIN-SUFFIX,jzagile.com
 DOMAIN-SUFFIX,jzgj.com
 DOMAIN-SUFFIX,jztysg.com
 DOMAIN-SUFFIX,jzywy.com
+DOMAIN-SUFFIX,kabaojiedan.com
 DOMAIN-SUFFIX,kaihong.com
 DOMAIN-SUFFIX,kaijiacloud.com
 DOMAIN-SUFFIX,kaijiejinrong.com
@@ -919,6 +923,8 @@ DOMAIN-SUFFIX,kelexuexi.com
 DOMAIN-SUFFIX,keyoo.com
 DOMAIN-SUFFIX,kgithub.com
 DOMAIN-SUFFIX,kingfeer.com
+DOMAIN-SUFFIX,kingfinecn.com
+DOMAIN-SUFFIX,kingmocn.com
 DOMAIN-SUFFIX,kiwiot.com
 DOMAIN-SUFFIX,kke.com.hk
 DOMAIN-SUFFIX,kkmmy.com
@@ -943,6 +949,7 @@ DOMAIN-SUFFIX,lckmzx.com
 DOMAIN-SUFFIX,ldboost.com
 DOMAIN-SUFFIX,ldd678.com
 DOMAIN-SUFFIX,leadweigh.com
+DOMAIN-SUFFIX,leaflow.net
 DOMAIN-SUFFIX,leelen.com
 DOMAIN-SUFFIX,letaoedu.com
 DOMAIN-SUFFIX,letnovel3.com
@@ -1404,6 +1411,7 @@ DOMAIN-SUFFIX,tjnhscgs.com
 DOMAIN-SUFFIX,tlkg.com
 DOMAIN-SUFFIX,tluyou.com
 DOMAIN-SUFFIX,tmallyc.com
+DOMAIN-SUFFIX,tmoretek.com
 DOMAIN-SUFFIX,tmwanba.com
 DOMAIN-SUFFIX,tnas.link
 DOMAIN-SUFFIX,tnas.online
@@ -1640,6 +1648,7 @@ DOMAIN-SUFFIX,yoouxuan.com
 DOMAIN-SUFFIX,youkuimg.icu
 DOMAIN-SUFFIX,youqian.pro
 DOMAIN-SUFFIX,youzhiyouxing.com
+DOMAIN-SUFFIX,yoyoadx.com
 DOMAIN-SUFFIX,yrqvlchq5.com
 DOMAIN-SUFFIX,ysdps.com
 DOMAIN-SUFFIX,yshoufa.com
