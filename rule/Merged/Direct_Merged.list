@@ -1,15 +1,15 @@
 # Direct_Merged_List
-# UPDATED: 2026-12-31 20:04:48 (UTC+8)
+# UPDATED: 2027-01-02 19:15:31 (UTC+8)
 # DOMAIN: 94
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 1613
+# DOMAIN-SUFFIX: 1621
 # IP-CIDR: 119
 # IP-CIDR6: 94
 # OTHER: 2
 # REMOVED BLACKLIST: 2
 # DEDUPED/CONFLICTS: 0
-# NEWLY ADDED: 9
-# TOTAL: 1922
+# NEWLY ADDED: 8
+# TOTAL: 1930
 
 DOMAIN,controlplane.tailscale.com
 DOMAIN,derp10b.tailscale.com
@@ -140,6 +140,7 @@ DOMAIN-SUFFIX,1lg35zb.cc
 DOMAIN-SUFFIX,1o057bolbb.com
 DOMAIN-SUFFIX,1panel.dev
 DOMAIN-SUFFIX,204cloud.com
+DOMAIN-SUFFIX,207888.xyz
 DOMAIN-SUFFIX,225284.xyz
 DOMAIN-SUFFIX,23hh.la
 DOMAIN-SUFFIX,25mao.com
@@ -340,6 +341,7 @@ DOMAIN-SUFFIX,banxueketang.com
 DOMAIN-SUFFIX,baoku.one
 DOMAIN-SUFFIX,baominggongju.com
 DOMAIN-SUFFIX,batchat.com
+DOMAIN-SUFFIX,bb1y.com
 DOMAIN-SUFFIX,bdcb.cc
 DOMAIN-SUFFIX,beautifulcarrot.com
 DOMAIN-SUFFIX,belimked.com
@@ -422,6 +424,7 @@ DOMAIN-SUFFIX,chessease.net
 DOMAIN-SUFFIX,chii.in
 DOMAIN-SUFFIX,china-amass.com
 DOMAIN-SUFFIX,chinatle.com
+DOMAIN-SUFFIX,chiptier.com
 DOMAIN-SUFFIX,chixiatech.com
 DOMAIN-SUFFIX,chocolateswap.com
 DOMAIN-SUFFIX,chuangke.tv
@@ -521,6 +524,7 @@ DOMAIN-SUFFIX,dockerpull.org
 DOMAIN-SUFFIX,dockerpull.pw
 DOMAIN-SUFFIX,dothantech.com
 DOMAIN-SUFFIX,douqq.com
+DOMAIN-SUFFIX,dpfydj.com
 DOMAIN-SUFFIX,drefine.com
 DOMAIN-SUFFIX,dropiy.com
 DOMAIN-SUFFIX,drvceo.com
@@ -736,6 +740,7 @@ DOMAIN-SUFFIX,hellotalk.com
 DOMAIN-SUFFIX,hexieark.com
 DOMAIN-SUFFIX,hexiny.com
 DOMAIN-SUFFIX,heysida.com
+DOMAIN-SUFFIX,heyyodj.com
 DOMAIN-SUFFIX,hezuvip.com
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,hfhs8x.info
@@ -747,6 +752,7 @@ DOMAIN-SUFFIX,hijin.vip
 DOMAIN-SUFFIX,hiocloud.com
 DOMAIN-SUFFIX,hiwms.com
 DOMAIN-SUFFIX,hjgdrop.cc
+DOMAIN-SUFFIX,hjryxl.com
 DOMAIN-SUFFIX,hkchat.app
 DOMAIN-SUFFIX,hnchasing.com
 DOMAIN-SUFFIX,hndk1.com
@@ -942,6 +948,7 @@ DOMAIN-SUFFIX,kuntapp.com
 DOMAIN-SUFFIX,kwai.net
 DOMAIN-SUFFIX,lanjiemao.com
 DOMAIN-SUFFIX,lanyun.net
+DOMAIN-SUFFIX,lanzb.com
 DOMAIN-SUFFIX,laogongju.com
 DOMAIN-SUFFIX,latexlive.com
 DOMAIN-SUFFIX,laupqc.com
@@ -1701,6 +1708,7 @@ DOMAIN-SUFFIX,zonlihome.com
 DOMAIN-SUFFIX,zqin758.xyz
 DOMAIN-SUFFIX,zsdc.eu.org
 DOMAIN-SUFFIX,zsytit.com
+DOMAIN-SUFFIX,ztmy.top
 DOMAIN-SUFFIX,ztytech.com
 DOMAIN-SUFFIX,zudanje.com
 DOMAIN-SUFFIX,zuidazym3u8.com
